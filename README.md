@@ -62,12 +62,12 @@ optimizer = ConstrainedOptimizer()
 - On our testing machine, we observed a speed increase of approximately 50% compared to the original tractor (based on CPU), but actual performance may vary depending on your specific hardware configuration
 
 ## Copyright & License
-Copyright 2011-2023 Dustin Lang (Perimeter Institute) & David W. Hogg (NYU/Flatiron)
-Copyright (C) 2026 Xiazhao ZHANG <zhangxz@zhejianglab.org>
+- Copyright 2011-2023 Dustin Lang (Perimeter Institute) & David W. Hogg (NYU/Flatiron)
+- Copyright (C) 2026 Xiazhao ZHANG <zhangxz@zhejianglab.org>
 
-Licensed under GPLv2; see the file LICENSE in the project root directory for details.
+- Licensed under GPLv2; see the file LICENSE in the project root directory for details.
 
-This project is a GPU-accelerated derivative of the Tractor project. All original code from Tractor follows GPLv2, and all newly added/modified code in tractor_gpu also adheres to GPLv2. Derivative works based on tractor_gpu must comply with GPLv2 as well.
+- This project is a GPU-accelerated derivative of the Tractor project. All original code from Tractor follows GPLv2, and all newly added/modified code in tractor_gpu also adheres to GPLv2. Derivative works based on tractor_gpu must comply with GPLv2 as well.
 
 ## Contributing
 
