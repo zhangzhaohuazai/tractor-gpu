@@ -1,3 +1,12 @@
+"""
+Copyright 2011-2023 Dustin Lang (Perimeter Institute) & David W. Hogg (NYU/Flatiron)
+Licensed under GPLv2; see LICENSE for details.
+
+Modified by: Xiazhao ZHANG
+Modified date: 2026-01-05
+Modified content: Added CUDA-based GPU acceleration logic, optimized the original CPU serial computing process.
+"""
+
 from __future__ import print_function
 import numpy as np
 from astrometry.util.ttime import Time
